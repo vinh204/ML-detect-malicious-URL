@@ -1,0 +1,10 @@
+Flask
+numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+tld
+tldextract
+googlesearch-python
+matplotlib

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="popup.css">
+    <title>URL Guard AI - Control Center</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Header: Tình trạng bảo vệ -->
+        <header>
+            <div class="status-badge" id="protection-status">
+                <span class="status-dot pulsing"></span>
+                <span class="status-text">BẢO VỆ ĐANG HOẠT ĐỘNG</span>
+            </div>
+            <div class="logo">
+                <h1>URL Guard AI</h1>
+            </div>
+        </header>
+
+        <!-- Trạng thái tab hiện tại -->
+        <section class="current-site-section">
+            <div class="section-title">Trang web hiện tại</div>
+            <div class="glass-card site-card" id="site-card">
+                <div class="site-info">
+                    <p id="current-url" class="url-text">Đang lấy URL...</p>
+                    <div id="quick-check-result" class="status-indicator">Đang quét...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quét thủ công -->
+        <section class="manual-scan-section">
+            <div class="section-title">Kiểm tra URL</div>
+            <div class="glass-card input-group">
+                <input type="text" id="manual-url-input" placeholder="Dán link vào đây để quét...">
+                <button id="manual-check-btn">Quét</button>
+            </div>
+            <div id="manual-result-container" class="manual-result-container hidden">
+                <div class="result-header">
+                    <span id="manual-result-status" class="status-indicator"></span>
+                </div>
+                <div class="result-body">
+                    <p id="manual-result-url" class="url-text"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Thống kê -->
+        <section class="stats-grid">
+            <div class="glass-card stat-item">
+                <div class="stat-value" id="blocked-count">0</div>
+                <div class="stat-label">Đã chặn</div>
+            </div>
+            <div class="glass-card stat-item">
+                <div class="stat-value" id="scanned-count">0</div>
+                <div class="stat-label">Đã quét</div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="divider"></div>
+            <p>Powered by KMA Group</p>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

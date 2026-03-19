@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRANG WEB ĐÃ BỊ CHẶN - ML URL Detector</title>
+    <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+    <div class="container">
+        <div class="icon-wrapper">
+            <span class="warning-icon">⛔</span>
+        </div>
+        <h1>Truy cập bị chặn!</h1>
+        <p class="subtitle">Trang web này đã bị hệ thống phát hiện là có dấu hiệu lừa đảo độc hại.</p>
+        
+        <div class="details-box">
+            <div class="detail-item">
+                <span class="label">URL:</span>
+                <span id="target-url" class="value">Đang tải...</span>
+            </div>
+            <div class="detail-item">
+                <span class="label">Loại đe dọa:</span>
+                <span id="threat-type" class="value">Phishing / Malicious</span>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button id="go-back" class="btn btn-primary">Trở về an toàn</button>
+            <button id="proceed" class="btn btn-secondary">Tôi vẫn muốn truy cập (Không khuyến nghị)</button>
+        </div>
+
+        <div class="footer">
+            <p>Powered by KMA Group</p>
+        </div>
+    </div>
+
+    <script src="blocked.js"></script>
+</body>
+</html>
